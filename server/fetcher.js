@@ -88,7 +88,7 @@ function updatePage(){
 				}
 				let text = $(`td > a[href="${item}"]`).parent().html();
 				let solved_percent = Math.floor((solved_count*100)/page_data[item].length);
-				$(`td > a[href="${item}"]`).parent().html(`<div style="position:relative;padding:0;margin:0"><div style="margin-left:-6px;padding-left:2px;margin-top:-6px;position:absolute;z-index:-1;background-color:lightgreen;float:left;height:8px;width:${solved_percent}%;font-size:8px;text-align:left;">${solved_count}</div> ${text}</div>`);
+				$(`td > a[href="${item}"]`).parent().html(`<div style="position:relative;padding:0;margin:0"><div style="margin-left:-6px;padding-left:2px;margin-top:-6px;position:absolute;z-index:-1;background-color:lightgreen;float:left;height:100%;width:${solved_percent}%;font-size:8px;text-align:left;">${solved_count}</div> ${text}</div>`);
 			}
 		} else {
 			for(let element of $("td > a")){
